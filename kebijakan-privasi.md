@@ -21,6 +21,10 @@ Cookie adalah berkas kecil yang disimpan di perangkatmu oleh peramban. Saat ini 
 
 Kamu bisa mengatur atau menolak cookie melalui pengaturan perambanmu. Menonaktifkan cookie tidak menghalangi kamu membaca artikel di situs ini.
 
+## Statistik Kunjungan
+
+Situs ini memakai Cloudflare Web Analytics untuk menghitung jumlah kunjungan dan halaman yang dibaca. Layanan ini tidak memasang cookie dan tidak mengumpulkan data pribadi untuk mengenali kamu. Datanya hanya kami lihat dalam bentuk ringkasan, misalnya jumlah pengunjung per hari.
+
 ## Iklan pihak ketiga
 
 Situs ini dapat menampilkan iklan dari penyedia pihak ketiga, termasuk Google, di kemudian hari.
