@@ -6,10 +6,10 @@ date: 2026-12-29 09:00:00 +0700
 image: /images/cover-teh-botol-sosro.jpg
 image_alt: "Pekerja di sebuah pabrik teh di Hindia Belanda, sekitar 1925"
 image_caption: "Foto ilustrasi arsip: pekerja di pabrik teh perusahaan Naga Huta Estate, Pematangsiantar, sekitar 1925. Bukan pabrik keluarga Sosrodjojo. Foto: C. J. Kleingrothe, koleksi KITLV, domain publik, via Wikimedia Commons."
-description: "Eh, tau gak sih? Teh botol yang sekarang ada di mana-mana berawal dari usaha teh seduh keluarga di Slawi, dan dari beberapa cara jualan yang gagal."
+description: "Teh botol yang sekarang ada di mana-mana berawal dari usaha teh seduh keluarga di Slawi, dan dari beberapa cara jualan yang gagal."
 ---
 
-Eh, tau gak sih? Teh dalam botol yang sekarang gampang banget ditemukan di warung, minimarket, dan meja makan, awalnya adalah teh seduh yang dijual oleh sebuah keluarga di Slawi, Jawa Tengah. Sebelum menjadi minuman siap minum, teh ini melewati beberapa cara pemasaran yang kurang berhasil.
+Teh dalam botol yang sekarang gampang banget ditemukan di warung, minimarket, dan meja makan, awalnya adalah teh seduh yang dijual oleh sebuah keluarga di Slawi, Jawa Tengah. Sebelum menjadi minuman siap minum, teh ini melewati beberapa cara pemasaran yang kurang berhasil.
 
 Ini kisah di balik Teh Botol Sosro.
 

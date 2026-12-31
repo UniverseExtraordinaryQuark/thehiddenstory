@@ -6,10 +6,10 @@ date: 2026-12-30 09:00:00 +0700
 image: /images/cover-makam-tutankhamun-1922.jpg
 image_alt: "Howard Carter memeriksa peti mati Tutankhamun di dalam makam"
 image_caption: "Howard Carter memeriksa peti mati Tutankhamun, 1922. Foto: Harry Burton, domain publik, via Wikimedia Commons."
-description: "Eh, tau gak sih? Makam raja Mesir yang paling terkenal di dunia ditemukan hampir utuh pada 1922, setelah ribuan tahun tersembunyi di bawah puing."
+description: "Makam raja Mesir yang paling terkenal di dunia ditemukan hampir utuh pada 1922, setelah ribuan tahun tersembunyi di bawah puing."
 ---
 
-Eh, tau gak sih? Salah satu penemuan arkeologi paling terkenal di dunia terjadi karena sebuah tangga yang tersembunyi di bawah sisa-sisa gubuk pekerja kuno. Di ujung tangga itu ada makam seorang raja muda Mesir, yang isinya hampir tidak tersentuh selama lebih dari tiga ribu tahun.
+Salah satu penemuan arkeologi paling terkenal di dunia terjadi karena sebuah tangga yang tersembunyi di bawah sisa-sisa gubuk pekerja kuno. Di ujung tangga itu ada makam seorang raja muda Mesir, yang isinya hampir tidak tersentuh selama lebih dari tiga ribu tahun.
 
 Raja itu bernama **Tutankhamun**. Mungkin kamu lebih mengenalnya sebagai "King Tut".
 

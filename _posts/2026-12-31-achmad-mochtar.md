@@ -7,10 +7,10 @@ image: /images/cover-achmad-mochtar.jpg
 image_portrait: true
 image_alt: "Potret Achmad Mochtar"
 image_caption: "Potret Achmad Mochtar (sebelum 1945). Foto: J. J. Teeuwisse, domain publik, via Wikimedia Commons."
-description: "Eh, tau gak sih? Ada ilmuwan Indonesia yang mengaku bersalah, padahal dia tidak melakukan apa-apa. Ini kisah Achmad Mochtar dan tragedi Klender 1944."
+description: "Pernah dengar gak, ada ilmuwan Indonesia yang mengaku bersalah, padahal dia tidak melakukan apa-apa? Ini kisah Achmad Mochtar dan tragedi Klender 1944."
 ---
 
-Eh, tau gak sih? Ada ilmuwan Indonesia yang menandatangani pengakuan sebagai pembunuh, padahal dia tidak bersalah. Dia melakukannya bukan untuk menyelamatkan diri sendiri, tapi supaya rekan-rekannya dibebaskan.
+Pernah dengar gak, ada ilmuwan Indonesia yang menandatangani pengakuan sebagai pembunuh, padahal dia tidak bersalah? Dia melakukannya bukan untuk menyelamatkan diri sendiri, tapi supaya rekan-rekannya dibebaskan.
 
 Namanya **Achmad Mochtar**. Kisahnya terjadi di masa pendudukan Jepang, dan selama puluhan tahun namanya sempat dianggap sebagai nama seorang penjahat. Butuh penelitian panjang untuk mengembalikan kehormatannya.
 
