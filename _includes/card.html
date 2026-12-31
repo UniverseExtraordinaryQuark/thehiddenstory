@@ -1,0 +1,14 @@
+{% assign p = include.post %}
+{% assign cslug = "" %}
+{% for c in site.data.categories %}{% if c.name == p.category %}{% assign cslug = c.slug %}{% endif %}{% endfor %}
+<article class="card">
+  <a class="card-img" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    <img src="{{ p.image | relative_url }}" alt="" loading="lazy" width="1200" height="675">
+  </a>
+  <div class="card-body">
+    {% if cslug != "" %}<a class="chip" href="{{ '/kategori/' | append: cslug | append: '/' | relative_url }}">{{ p.category }}</a>{% endif %}
+    <h2 class="card-title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h2>
+    <p class="card-desc">{{ p.description }}</p>
+    <p class="meta"><time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%-d" }} {% assign bln = "Januari,Februari,Maret,April,Mei,Juni,Juli,Agustus,September,Oktober,November,Desember" | split: "," %}{% assign mi = p.date | date: "%-m" | minus: 1 %}{{ bln[mi] }} {{ p.date | date: "%Y" }}</time></p>
+  </div>
+</article>

@@ -1,0 +1,21 @@
+- name: Forgotten Heroes
+  slug: forgotten-heroes
+  desc: Tokoh dari Indonesia dan dunia yang jasanya besar tetapi kurang dikenal.
+- name: Science's Darkest Chapter
+  slug: sciences-darkest-chapter
+  desc: Pelanggaran etika dan penyalahgunaan ilmu pengetahuan, serta pelajaran yang lahir darinya.
+- name: History's Unanswered Questions
+  slug: historys-unanswered-questions
+  desc: Peristiwa yang penyebab atau jalannya masih diperdebatkan para sejarawan.
+- name: The Human Cost of Power
+  slug: the-human-cost-of-power
+  desc: Dampak keputusan penguasa dan penjajah terhadap kehidupan rakyat biasa.
+- name: Discoveries That Changed the World
+  slug: discoveries-that-changed-the-world
+  desc: Penemuan dan terobosan yang mengubah cara manusia memahami dunia.
+- name: Behind the Brand
+  slug: behind-the-brand
+  desc: Kisah asal-usul, perubahan, dan perjalanan merek serta perusahaan terkenal.
+- name: Mind & Behavior
+  slug: mind-and-behavior
+  desc: Kisah nyata tentang psikologi dan perilaku manusia.

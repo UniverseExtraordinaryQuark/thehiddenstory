@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<section class="hero small">
+  <p class="eyebrow"><a href="{{ '/kategori/' | relative_url }}">Kategori</a></p>
+  <h1>{{ page.category_name }}</h1>
+  <p class="lead">{{ page.description }}</p>
+</section>
+{% assign found = 0 %}
+<div class="grid">
+  {% for post in site.posts %}
+    {% if post.category == page.category_name %}
+      {% assign found = found | plus: 1 %}
+      {% include card.html post=post %}
+    {% endif %}
+  {% endfor %}
+</div>
+{% if found == 0 %}<p class="empty">Belum ada kisah di kategori ini. Segera hadir.</p>{% endif %}

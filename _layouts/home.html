@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<section class="hero">
+  <p class="eyebrow">Selamat datang di arsip kisah</p>
+  <h1>Kisah yang luput dari buku pelajaran.</h1>
+  <p class="lead">{{ site.description }}</p>
+</section>
+<section aria-labelledby="terbaru">
+  <h2 id="terbaru" class="section-title">Kisah terbaru</h2>
+  <div class="grid">
+    {% for post in site.posts %}
+      {% include card.html post=post %}
+    {% endfor %}
+  </div>
+</section>
+<section aria-labelledby="kat">
+  <h2 id="kat" class="section-title">Jelajahi kategori</h2>
+  <ul class="cat-list">
+    {% for c in site.data.categories %}
+    <li><a href="{{ '/kategori/' | append: c.slug | append: '/' | relative_url }}"><strong>{{ c.name }}</strong><span>{{ c.desc }}</span></a></li>
+    {% endfor %}
+  </ul>
+</section>

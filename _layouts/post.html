@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{% assign cslug = "" %}
+{% for c in site.data.categories %}{% if c.name == page.category %}{% assign cslug = c.slug %}{% endif %}{% endfor %}
+{% assign bln = "Januari,Februari,Maret,April,Mei,Juni,Juli,Agustus,September,Oktober,November,Desember" | split: "," %}
+{% assign mi = page.date | date: "%-m" | minus: 1 %}
+<article class="prose post">
+  <header class="post-header">
+    {% if cslug != "" %}<a class="chip" href="{{ '/kategori/' | append: cslug | append: '/' | relative_url }}">{{ page.category }}</a>{% endif %}
+    <h1>{{ page.title }}</h1>
+    <p class="meta">{{ page.author | default: "Redaksi The Hidden Story" }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d" }} {{ bln[mi] }} {{ page.date | date: "%Y" }}</time></p>
+  </header>
+  {% if page.image %}
+  <figure class="cover{% if page.image_portrait %} portrait{% endif %}">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1200" height="800">
+    {% if page.image_caption %}<figcaption>{{ page.image_caption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+  {{ content }}
+  <nav class="post-nav" aria-label="Navigasi artikel">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% endif %}
+    {% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
+  </nav>
+</article>

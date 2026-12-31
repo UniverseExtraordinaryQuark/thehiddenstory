@@ -1,0 +1,16 @@
+---
+layout: default
+title: Kategori
+description: Tujuh kategori kisah di The Hidden Story.
+permalink: /kategori/
+---
+<section class="hero small">
+  <p class="eyebrow">Kategori</p>
+  <h1>Tujuh rak kisah</h1>
+  <p class="lead">Setiap kisah di The Hidden Story masuk ke salah satu dari tujuh kategori ini.</p>
+</section>
+<ul class="cat-list">
+  {% for c in site.data.categories %}
+  <li><a href="{{ '/kategori/' | append: c.slug | append: '/' | relative_url }}"><strong>{{ c.name }}</strong><span>{{ c.desc }}</span></a></li>
+  {% endfor %}
+</ul>

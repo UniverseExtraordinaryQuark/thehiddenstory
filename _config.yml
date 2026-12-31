@@ -1,0 +1,40 @@
+title: The Hidden Story
+tagline: Kisah yang luput dari buku pelajaran.
+description: "The Hidden Story: kisah sejarah, sains, merek, serta pikiran dan perilaku manusia yang jarang diceritakan, dari Indonesia dan dunia."
+url: https://thehiddenstory.web.id
+baseurl: ""
+lang: id
+timezone: Asia/Jakarta
+permalink: /:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+feed:
+  path: feed.xml
+
+logo: /images/og-default.jpg
+image: /images/og-default.jpg
+
+twitter:
+  card: summary_large_image
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
