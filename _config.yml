@@ -18,8 +18,6 @@ feed:
 logo: /images/og-default.jpg
 image: /images/og-default.jpg
 
-twitter:
-  card: summary_large_image
 
 defaults:
   - scope:
