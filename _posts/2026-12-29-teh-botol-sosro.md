@@ -27,6 +27,8 @@ Pada **1960**, Soegiharto Sosrodjojo dan keluarganya pindah ke Jakarta. Tujuanny
 
 Masalahnya, memperkenalkan teh seduh kepada orang banyak tidak semudah kedengarannya. Keluarga ini mencoba beberapa cara.
 
+Di titik ini, produk yang mereka jual masih berupa teh seduh, yaitu teh yang perlu diseduh sendiri sebelum diminum. Kebiasaan ini sudah dikenal luas, tetapi juga berarti pembeli harus menyiapkan air panas dan menyeduhnya di rumah atau di tempat usaha. Perubahan besar baru terjadi ketika teh itu ditawarkan dalam bentuk yang sudah siap diminum.
+
 ## Cicip rasa di pasar
 
 Sekitar tahun 1965, mereka mencoba strategi yang disebut "cicip rasa". Mereka mendatangi tempat-tempat ramai, termasuk pasar-pasar tradisional, lalu memasak dan menyeduh teh langsung di tempat, supaya orang bisa mencicipinya.
